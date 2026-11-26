@@ -1,3 +1,4 @@
+
 public class one {
     public String longestCommonPrefix(String[] str) {
         //your code goes here
