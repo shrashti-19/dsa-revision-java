@@ -1,23 +1,17 @@
 public class third{
     public String reverseWords(String s) {
-        Stack<String> stack = new Stack<>();
-        String[] words = s.trim().split("\\s+");
+        String[]words = s.trim().split("\\s+");
+        String result = "";
 
-        for(int i=0 ; i<words.length ; i++){
-            String word = words[i];
-            stack.push(word);    
-        }
+        for(int i=words.length-1 ; i>=0 ; i--){
+            String currentWord = words[i];
 
-        StringBuilder sb = new StringBuilder();
-        while(!stack.isEmpty()){
-            String word = stack.pop();
-            if(sb.isEmpty()){
-                sb.append(word);
+            if(result.isEmpty()){
+                result+=currentWord;
             }else{
-                sb.append(" ");
-                sb.append(word);
+                result+=" " + currentWord;
             }
         }
-        return sb.toString();
+        return result;
     }
 }
