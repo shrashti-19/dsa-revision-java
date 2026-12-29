@@ -1,3 +1,5 @@
+import java.util.*;
+
 public class third{
     Stack<Integer> s1;
     Stack<Integer> minStack;

@@ -1,7 +1,9 @@
+import java.util.*;
+
 public class second{
     Stack<Integer> s1;
     Stack<Integer> s2;
-    public StackQueue() {
+    public second() {
         s1 = new Stack<>();
         s2 = new Stack<>();
     }
